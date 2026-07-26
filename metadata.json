@@ -1,0 +1,6 @@
+{
+  "name": "Online Banking Hub",
+  "description": "An educational platform designed to teach users about the benefits, functionality, and security of online banking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
